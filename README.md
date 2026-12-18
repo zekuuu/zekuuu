@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b3d91,100:05cbf7&text=Zean%20Kurt%20Balboa&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=16" alt="Zean Kurt Balboa" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=05CBF7&center=true&vCenter=true&width=520&lines=Aspiring+Software+Engineer;I+build+web+apps+end-to-end;Co-founder+%40+WebX+%26+Studio+Nomads;Hackathon+finalist+%C2%B7+Blockchain+enthusiast;Photographer+behind+Shot+by+ZK" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=05CBF7&center=true&vCenter=true&width=520&lines=Full-stack+web+developer+%26+aspiring+SWE;I+build+web+apps+end-to-end;Building+with+AI+coding+agents;Co-founder+%40+WebX;Open+to+internships+%26+client+projects" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,13 +22,13 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2305cbf7" width="22" height="22" align="top" alt="" /> About me
 
-I'm a third-year **BS Computer Science** student at Cavite State University and a full-stack developer who ships end to end. **Co-founder** of **WebX** and **Studio Nomads**. **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**.
+I'm a third-year **BS Computer Science** student at Cavite State University and a full-stack developer who ships end to end. **Co-founder** of **WebX**, a web development team for real clients. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, client projects and collaborations.
 
 - <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **WebX**, shipping websites and web apps for real clients
-- <img src="https://api.iconify.design/lucide/camera.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **Studio Nomads**, a photography collective, and photographer under **Shot by ZK**
+- <img src="https://api.iconify.design/lucide/users.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **Studio Nomads**
 - <img src="https://api.iconify.design/lucide/trophy.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us)
 - <img src="https://api.iconify.design/lucide/medal.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Finalist at the **ICP Hub Philippines iThink Hackathon**
-- <img src="https://api.iconify.design/lucide/bot.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **AI-assisted development**: I work with tools like Claude, Codex, GitHub Copilot, Cursor and Antigravity as pair programmers to move faster, while I own the architecture, code review and debugging
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Agentic development**: I build with AI coding agents (Claude Code, Codex CLI, Cursor, GitHub Copilot, Antigravity) inside a structured workflow: a clear spec, a repo memory layer and an AGENTS.md. I own the architecture, code review and debugging
 - <img src="https://api.iconify.design/lucide/badge-check.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **TESDA NC II** certified in Computer Systems Servicing
 
 ---
@@ -40,12 +40,12 @@ I'm a third-year **BS Computer Science** student at Cavite State University and 
 | **[Clario](https://github.com/zekuuu/clario)** | Desktop spreadsheet validation and auditing tool. React, TypeScript, Vite, FastAPI, SQLite, Electron. | **Full-stack Developer** |
 | **[CLINIQ](https://github.com/zekuuu/cliniq)** | Clinic tracking and monitoring system for Mendez Christian Academy, built with CvSU CEIT teammates. React, TypeScript, Laravel, Tailwind, MySQL. | **Lead Developer** |
 | **[zen-bot](https://github.com/zekuuu/zen-bot)** | Discord bot with an embed builder and ElevenLabs text-to-speech for Taglish voice channels. Discord.js. | **Backend Developer** |
-| **[Portfolio](https://github.com/zekuuu/zeankurt-portfolio)** | [zeankurt.vercel.app](https://zeankurt.vercel.app): animated personal site with a photography gallery. Next.js, TypeScript, Tailwind, GSAP, Framer Motion. | **Frontend Developer & Designer** |
+| **[Portfolio](https://github.com/zekuuu/zeankurt-portfolio)** | [zeankurt.vercel.app](https://zeankurt.vercel.app): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase, GSAP, Framer Motion. | **Frontend Developer & Designer** |
 | **[Campus Org Event Management](https://github.com/zekuuu/Centralized-Campus-Org-Event-Management)** | Centralized system for managing campus organization events. | **Software Developer** |
 | **[Lost-N-Found](https://github.com/zekuuu/Lost-N-Found)** | Lost and found system. | **Software Developer** |
 | **Next.js starters** | Reusable project templates: [Next.js + Supabase](https://github.com/zekuuu/nextjs-supabase-template) and [Next.js + Laravel](https://github.com/zekuuu/nextjs-laravel-template). | **Full-stack Developer** |
 | **[WebX](https://github.com/Build-on-Web-X/web-x)** | Web development team and organization I co-founded. | **Co-founder & Full-stack Developer** |
-| **Studio Nomads** | Photography collective I co-founded. | **Co-founder, Photographer, Videographer, & Editor** |
+| **Studio Nomads** | Creative studio I co-founded. | **Co-founder** |
 | **[iThink 2025 ICP Hackathon](https://github.com/waffensultan/ithink2025-icp-hackathon)** | Hackathon entry that reached the finalist round at ICP Hub Philippines. | **Team Member · Finalist** |
 | **[Automated Faculty Load & Room Scheduler](https://github.com/kurtmccarver/Automated-Faculty-Load-Room-Scheduler)** | Automated scheduling of faculty loads and rooms. | **Contributing Developer** |
 | **[KokConnect](https://github.com/zekuuu/kokconnect)** | Online ordering web app with menu search and sorting, cart, checkout with map-based delivery location, and order tracking. Next.js. | **Lead Developer** |
