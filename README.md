@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b3d91,100:05cbf7&text=Zean%20Kurt%20Balboa&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=16" alt="Zean Kurt Balboa" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0b3d91,100:05cbf7&text=Zean%20Kurt%20Balboa&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-stack%20Software%20Engineer&descAlignY=60&descSize=16" alt="Zean Kurt Balboa" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=05CBF7&center=true&vCenter=true&width=520&lines=Full-stack+web+developer+%26+aspiring+SWE;I+build+web+apps+end-to-end;Building+with+AI+coding+agents;Co-founder+%40+WebX;Open+to+internships+%26+client+projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=05CBF7&center=true&vCenter=true&width=520&lines=Full-stack+software+engineer;I+build+web+apps+end-to-end;Spec-driven%2C+agentic+engineering;Co-founder+%40+WebX;Open+to+internships+%26+client+projects" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,13 +22,13 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2305cbf7" width="22" height="22" align="top" alt="" /> About me
 
-I'm a third-year **BS Computer Science** student at Cavite State University and a full-stack developer who ships end to end. **Co-founder** of **WebX**, a web development team for real clients. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, client projects and collaborations.
+I'm a third-year **BS Computer Science** student at Cavite State University and a full-stack software engineer who ships end to end. **Co-founder** of **WebX**, a web development team for real clients. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, client projects and collaborations.
 
 - <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **WebX**, shipping websites and web apps for real clients
 - <img src="https://api.iconify.design/lucide/users.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **Studio Nomads**
 - <img src="https://api.iconify.design/lucide/trophy.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us)
 - <img src="https://api.iconify.design/lucide/medal.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Finalist at the **ICP Hub Philippines iThink Hackathon**
-- <img src="https://api.iconify.design/lucide/bot.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Agentic development**: I build with AI coding agents (Claude Code, Codex CLI, Cursor, GitHub Copilot, Antigravity) inside a structured workflow: a clear spec, a repo memory layer and an AGENTS.md. I own the architecture, code review and debugging
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Spec-driven, agentic engineering**: I plan work from a written spec, keep repo-level context and an AGENTS.md, and use tools like Claude Code, Codex CLI, Cursor, GitHub Copilot and Antigravity to speed up implementation. I own the architecture, review every change and do the debugging
 - <img src="https://api.iconify.design/lucide/badge-check.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **TESDA NC II** certified in Computer Systems Servicing
 
 ---
