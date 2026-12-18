@@ -43,7 +43,7 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 | **[zen-bot](https://github.com/zekuuu/zen-bot)** | Self-hosted Discord.js embed builder with reusable SQLite templates and offline-capable navigation. | **Backend Developer** |
 | **[Portfolio](https://github.com/zekuuu/zeankurt-portfolio)** | [zeankurt.vercel.app](https://zeankurt.vercel.app): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
 | **[Campus Org Event Management](https://github.com/zekuuu/Centralized-Campus-Org-Event-Management)** | Centralized system for managing campus organization events. Archived. Next.js, Laravel, MySQL. | **Lead Developer** |
-| **[Lost-N-Found](https://github.com/zekuuu/Lost-N-Found)** | Lost and found system. | **Software Developer** |
+| **[Lost-N-Found](https://github.com/zekuuu/Lost-N-Found)** | Lost and found system. | **Full-stack Developer** |
 | **Next.js starters** | Reusable project templates: [Next.js + Supabase](https://github.com/zekuuu/nextjs-supabase-template) and [Next.js + Laravel](https://github.com/zekuuu/nextjs-laravel-template). | **Full-stack Developer** |
 | **[WebX](https://github.com/Build-on-Web-X/web-x)** | Web development team I co-founded. Currently inactive. | **Co-founder & Full-stack Developer** |
 | **Studio Nomads** | Co-founded Studio Nomads. | **Co-founder** |
