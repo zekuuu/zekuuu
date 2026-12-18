@@ -22,9 +22,9 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2305cbf7" width="22" height="22" align="top" alt="" /> About me
 
-I'm a third-year **BS Computer Science** student at Cavite State University, a full-stack web developer and an aspiring software engineer who ships end to end. **Co-founder** of **WebX** (currently inactive). **Web and Mobile App Developer Intern at Symph** (October 2026–present). Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, collaborations and hackathon teams.
+I'm a third-year **BS Computer Science** student at Cavite State University, a full-stack web developer and an aspiring software engineer who ships end to end. **Co-founder** of **WebX**. **Web and Mobile App Developer Intern at Symph** (October 2026–present). **Skill Builder, Software Engineering Department** at the **AWS Student Builder Group (Spade, CvSU)**. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, collaborations and hackathon teams.
 
-- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **WebX** (currently inactive)
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **WebX**
 - <img src="https://api.iconify.design/lucide/users.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **Studio Nomads**
 - <img src="https://api.iconify.design/lucide/trophy.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us)
 - <img src="https://api.iconify.design/lucide/medal.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Finalist at the **ICP Hub Philippines iThink Hackathon**
@@ -45,7 +45,7 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 | **[Campus Org Event Management](https://github.com/zekuuu/Centralized-Campus-Org-Event-Management)** | Centralized system for managing campus organization events. Archived. Next.js, Laravel, MySQL. | **Lead Developer** |
 | **[Lost-N-Found](https://github.com/zekuuu/Lost-N-Found)** | Lost and found system. | **Full-stack Developer** |
 | **Next.js starters** | Reusable project templates: [Next.js + Supabase](https://github.com/zekuuu/nextjs-supabase-template) and [Next.js + Laravel](https://github.com/zekuuu/nextjs-laravel-template). | **Full-stack Developer** |
-| **[WebX](https://github.com/Build-on-Web-X/web-x)** | Web development team I co-founded. Currently inactive. | **Co-founder & Full-stack Developer** |
+| **[WebX](https://github.com/Build-on-Web-X/web-x)** | Web development team I co-founded. | **Co-founder & Full-stack Developer** |
 | **Studio Nomads** | Co-founded Studio Nomads. | **Co-founder** |
 | **[iThink 2025 ICP Hackathon](https://github.com/waffensultan/ithink2025-icp-hackathon)** | Hackathon entry that reached the finalist round at ICP Hub Philippines. | **Team Member · Finalist** |
 | **[Automated Faculty Load & Room Scheduler](https://github.com/kurtmccarver/Automated-Faculty-Load-Room-Scheduler)** | Automated scheduling of faculty loads and rooms. | **Lead Backend Developer** |
