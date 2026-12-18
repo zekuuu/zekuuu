@@ -22,7 +22,7 @@
 
 ## <img src="https://api.iconify.design/lucide/user.svg?color=%2305cbf7" width="22" height="22" align="top" alt="" /> About me
 
-I'm a third-year **BS Computer Science** student at Cavite State University, a full-stack web developer and an aspiring software engineer who ships end to end. **Co-founder** of **WebX**. **Web and Mobile App Developer Intern at Symph** (October 2026–present). Member of the **AWS Student Builder Group – Spade (CvSU)** Skill Builder Program, Software Development / Engineering Department. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, collaborations and hackathon teams.
+I'm a third-year **BS Computer Science** student at Cavite State University, a full-stack web developer and an aspiring software engineer who ships end to end. **Co-founder** of **WebX**. **Web and Mobile App Developer Intern at Symph** (October 2026–present). Member of the **AWS Student Builder Group – Spade (CvSU)**, Software Development / Engineering Department. Received the **Best Pivot Award** at the Base Batches Global Buildathon 2025 (Team TryCatch Us); finalist at the **ICP Hub Philippines iThink Hackathon**. Open to internships, collaborations and hackathon teams.
 
 - <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **WebX**
 - <img src="https://api.iconify.design/lucide/users.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Co-founder of **Studio Nomads**
@@ -30,7 +30,7 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 - <img src="https://api.iconify.design/lucide/medal.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> Finalist at the **ICP Hub Philippines iThink Hackathon**
 - <img src="https://api.iconify.design/lucide/bot.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **Spec-driven agentic development**: I plan work from a written spec, keep repo-level context and an AGENTS.md, and use tools like Claude Code, Codex CLI, Cursor, GitHub Copilot and Antigravity to speed up implementation. I own the architecture, review every change and do the debugging
 - <img src="https://api.iconify.design/lucide/badge-check.svg?color=%2305cbf7" width="18" height="18" align="absmiddle" alt="" /> **TESDA NC II** certified in Computer Systems Servicing
-- Member of the **AWS Student Builder Group – Spade (CvSU)**, Skill Builder Program, Software Development / Engineering Department
+- Member of the **AWS Student Builder Group – Spade (CvSU)**, Software Development / Engineering Department
 
 ---
 
