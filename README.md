@@ -39,26 +39,26 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 | Project | What it is | My role |
 | --- | --- | --- |
 | **[Clario](https://github.com/zekuuu/clario)** | Desktop spreadsheet validation and auditing tool preparing for release. React, TypeScript, Vite, FastAPI, SQLite, Tauri. | **Full-stack Developer** |
-| **[CLINIQ](https://github.com/zekuuu/cliniq)** | Clinic tracking and monitoring system for Mendez Christian Academy, built with CvSU CEIT teammates. Preparing for deployment. React, TypeScript, Laravel, Tailwind, MySQL. | **Lead Developer** |
-| **[zen-bot](https://github.com/zekuuu/zen-bot)** | Self-hosted Discord.js embed builder with reusable SQLite templates and offline-capable navigation. | **Backend Developer** |
-| **[Portfolio](https://github.com/zekuuu/zeankurt-portfolio)** | [zeankurt.vercel.app](https://zeankurt.vercel.app): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
-| **[Campus Org Event Management](https://github.com/zekuuu/Centralized-Campus-Org-Event-Management)** | Centralized system for managing campus organization events. Archived. Next.js, Laravel, MySQL. | **Lead Developer** |
-| **[Lost-N-Found](https://github.com/zekuuu/Lost-N-Found)** | Lost and found system. | **Full-stack Developer** |
+| **CLINIQ** | Clinic tracking and monitoring system for Mendez Christian Academy, built with CvSU CEIT teammates. Preparing for deployment. React, TypeScript, Laravel, Tailwind, MySQL. | **Lead Developer** |
+| **zen-bot** | Self-hosted Discord.js embed builder with reusable SQLite templates and offline-capable navigation. | **Backend Developer** |
+| **Portfolio** | [zeankurt.vercel.app](https://zeankurt.vercel.app): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
+| **Campus Org Event Management** | Centralized system for managing campus organization events. Archived. Next.js, Laravel, MySQL. | **Lead Developer** |
+| **Lost-N-Found** | Lost and found system. | **Full-stack Developer** |
 | **Next.js starters** | Reusable project templates: [Next.js + Supabase](https://github.com/zekuuu/nextjs-supabase-template) and [Next.js + Laravel](https://github.com/zekuuu/nextjs-laravel-template). | **Full-stack Developer** |
 | **[WebX](https://github.com/Build-on-Web-X/web-x)** | Web development team I co-founded. | **Co-founder & Full-stack Developer** |
 | **Studio Nomads** | Co-founded Studio Nomads. | **Co-founder** |
 | **[iThink 2025 ICP Hackathon](https://github.com/waffensultan/ithink2025-icp-hackathon)** | Hackathon entry that reached the finalist round at ICP Hub Philippines. | **Team Member · Finalist** |
 | **[Automated Faculty Load & Room Scheduler](https://github.com/kurtmccarver/Automated-Faculty-Load-Room-Scheduler)** | Automated scheduling of faculty loads and rooms. | **Lead Backend Developer** |
-| **[KokConnect](https://github.com/zekuuu/kokconnect)** | Archived online food ordering web app with menu, cart, map-based delivery location and order tracking. Next.js. | **Lead Developer** |
+| **KokConnect** | Archived online food ordering web app with menu, cart, map-based delivery location and order tracking. Next.js. | **Lead Developer** |
 | **[NameThat](https://github.com/kurtmccarver/name-that)** | Web3 mini app on Base where users upload an image and the community suggests and votes on names. Archived hackathon project with profile, exploration, creation and voting flows, leaderboard and wallet linking. Next.js, Tailwind, Supabase. | **Full-stack Developer** |
 | **[Beavr](https://github.com/kurtmccarver/Beavr)** | Archived on-demand local services platform with specialist onboarding, customer requests and map-based job tracking. Next.js, Supabase. | **Frontend Developer** |
 | **[Aurum](https://github.com/kuwarte/aurum)** | Autonomous AI credit bureau on the Casper Network that gives wallets and agents a verifiable on-chain credit profile. I wrote the Odra smart contracts (CreditRegistry, OraclePaywall, ReputationRegistry), the deployment scripts and docs, and wired the frontend demo to the API. Rust, Python, Next.js. | **Smart Contract Developer** |
-| **[Capture The Block UI](https://github.com/zekuuu/ctb-ui)** | Interface for Capture The Block, a blockchain game made for the Blockchain Conference 2025, with a cyberpunk neon design, animated overlays and sound effects. Next.js, Tailwind. | **Frontend Developer** |
+| **Capture The Block UI** | Interface for Capture The Block, a blockchain game made for the Blockchain Conference 2025, with a cyberpunk neon design, animated overlays and sound effects. Next.js, Tailwind. | **Frontend Developer** |
 | **[PlanPal](https://github.com/kurtmccarver/plan-pal)** | Escrow-based platform where organizations manage group funds transparently with vaults and role-based access. I built the onboarding and sign-up pages. Next.js. | **Frontend Developer** |
-| **[Peppa's Shoppe Discord Bot](https://github.com/zekuuu/Peppa-Slave)** | Custom Discord bot for the Peppa's Shoppe server with a ticket system, vouch system and moderation commands. Aoi.js. | **Discord Bot Developer** |
+| **Peppa's Shoppe Discord Bot** | Custom Discord bot for the Peppa's Shoppe server with a ticket system, vouch system and moderation commands. Aoi.js. | **Discord Bot Developer** |
 | **[ZiellyCheese](https://github.com/zekuuu/ZiellyCheese)** | Dedicated website for ZiellyCheese, built with HTML and CSS. | **Web Developer** |
-| **[StitchyBot](https://github.com/zekuuu/StitchyBot)** | Aoi.js Discord bot template with command, variable, status and bot handlers, shared for other bot makers. | **Discord Bot Developer** |
-| **Academic projects** ([BSCS-CvSU](https://github.com/zekuuu/BSCS-CvSU), [PromptEngineering-DCIT25](https://github.com/zekuuu/PromptEngineering-DCIT25)) | Coursework and projects from my BS Computer Science program at CvSU. | **BS Computer Science Student** |
+| **StitchyBot** | Aoi.js Discord bot template with command, variable, status and bot handlers. | **Discord Bot Developer** |
+| **Academic projects** (BSCS-CvSU, PromptEngineering-DCIT25) | Coursework and projects from my BS Computer Science program at CvSU. | **BS Computer Science Student** |
 | **Zentra** | Discord community for blockchain and web3 knowledge sharing. | **Head Admin & Moderation** |
 | **FeedFlow** | Client proposal for an agri-supply retail store: a browser-based operations platform focused on cash and inventory accountability. | **Co-author · System Proposal** |
 
