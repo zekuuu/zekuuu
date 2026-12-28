@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-zeankurt.vercel.app-0b3d91?style=for-the-badge&logo=vercel&logoColor=white)](https://zeankurt.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-www.zeankurt.dev-0b3d91?style=for-the-badge&logo=vercel&logoColor=white)](https://www.zeankurt.dev)
 [![Email](https://img.shields.io/badge/Email-zkg.balboa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zkg.balboa@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-zeank-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeank)
 [![Instagram](https://img.shields.io/badge/Instagram-@sc.kurty.z-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sc.kurty.z)
@@ -41,7 +41,7 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 | **[Clario](https://github.com/zekuuu/clario)** | Desktop spreadsheet validation and auditing tool preparing for release. React, TypeScript, Vite, FastAPI, SQLite, Tauri. | **Full-stack Developer** |
 | **CLINIQ** | Clinic tracking and monitoring system for Mendez Christian Academy, built with CvSU CEIT teammates. Preparing for deployment. React, TypeScript, Laravel, Tailwind, MySQL. | **Lead Developer** |
 | **zen-bot** | Self-hosted Discord.js embed builder with reusable SQLite templates and offline-capable navigation. | **Backend Developer** |
-| **Portfolio** | [zeankurt.vercel.app](https://zeankurt.vercel.app): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
+| **Portfolio** | [www.zeankurt.dev](https://www.zeankurt.dev): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
 | **Campus Org Event Management** | Centralized system for managing campus organization events. Archived. Next.js, Laravel, MySQL. | **Lead Developer** |
 | **Lost-N-Found** | Lost and found system. | **Full-stack Developer** |
 | **Next.js starters** | Reusable project templates: [Next.js + Supabase](https://github.com/zekuuu/nextjs-supabase-template) and [Next.js + Laravel](https://github.com/zekuuu/nextjs-laravel-template). | **Full-stack Developer** |
@@ -140,7 +140,7 @@ I'm a developer who ships end to end and cares about getting the details right. 
 
 <a href="mailto:zkg.balboa@gmail.com?subject=Let%27s%20work%20together"><img src="https://img.shields.io/badge/Email_me-zkg.balboa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 <a href="https://www.linkedin.com/in/zeank"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://zeankurt.vercel.app"><img src="https://img.shields.io/badge/See_my-Portfolio-0b3d91?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.zeankurt.dev"><img src="https://img.shields.io/badge/See_my-Portfolio-0b3d91?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
