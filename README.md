@@ -39,7 +39,7 @@ I'm a third-year **BS Computer Science** student at Cavite State University, a f
 | Project | What it is | My role |
 | --- | --- | --- |
 | **[Clario](https://github.com/zekuuu/clario)** | Windows desktop app for comparing, validating and auditing spreadsheet data. React, TypeScript, Vite, FastAPI, SQLite, Tauri. | **Full-stack Developer** |
-| **[Where Were We](https://github.com/zekuuu/where-were-we)** | A template that gives a project one memory for all its AI agents, in plain Markdown. [Guide](https://docs.zeankurt.dev/docs/where-were-we/). Markdown, Node.js, Obsidian. | **Author** |
+| **[Where Were We](https://github.com/zekuuu/where-were-we)** | A template that gives a project one memory for all its AI agents, in plain Markdown. [Guide](https://docs.zeankurt.dev/where-were-we/). Markdown, Node.js, Obsidian. | **Author** |
 | **CLINIQ** | Clinic tracking and monitoring system for Mendez Christian Academy, built with CvSU CEIT teammates. Preparing for deployment. React, TypeScript, Laravel, Tailwind, MySQL. | **Lead Developer** |
 | **zen-bot** | Self-hosted Discord.js embed builder with reusable SQLite templates and offline-capable navigation. | **Backend Developer** |
 | **Portfolio** | [www.zeankurt.dev](https://www.zeankurt.dev): my personal site and project showcase. Next.js, TypeScript, Tailwind, Supabase. | **Frontend Developer & Designer** |
